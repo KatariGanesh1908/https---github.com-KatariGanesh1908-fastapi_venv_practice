@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shared-calculator"
+version = "1.0.0"
+description = "A reusable calculator package"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["calculator*"]
