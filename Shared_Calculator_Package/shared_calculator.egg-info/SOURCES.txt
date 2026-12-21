@@ -1,9 +1,0 @@
-pyproject.toml
-calculator/__init__.py
-calculator/addition.py
-calculator/multiplication.py
-calculator/subtraction.py
-shared_calculator.egg-info/PKG-INFO
-shared_calculator.egg-info/SOURCES.txt
-shared_calculator.egg-info/dependency_links.txt
-shared_calculator.egg-info/top_level.txt
