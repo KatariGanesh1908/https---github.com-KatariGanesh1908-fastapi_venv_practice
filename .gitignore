@@ -4,3 +4,26 @@ __pycache__/
 *.db
 .env
 *.egg-info/
+# Virtual environments
+venv*/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Environment variables
+.env
+
+# Python package metadata
+*.egg-info/
+
+# Pytest
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
