@@ -12,13 +12,6 @@ def home():
         "port": 8001
     }
 
-@app.get("/add")
-def addition(a: int, b: int):
-    return {
-        "environment": "venv2",
-        "operation": "addition",
-        "result": add(a, b)
-    }
 
 @app.get("/subtract")
 def subtraction(a: int, b: int):
@@ -26,12 +19,4 @@ def subtraction(a: int, b: int):
         "environment": "venv2",
         "operation": "subtraction",
         "result": subtract(a, b)
-    }
-
-@app.get("/multiply")
-def multiplication(a: int, b: int):
-    return {
-        "environment": "venv2",
-        "operation": "multiplication",
-        "result": multiply(a, b)
     }
