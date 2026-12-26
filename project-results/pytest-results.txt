@@ -1,0 +1,28 @@
+FASTAPI CALCULATOR PROJECT - TEST EXECUTION RESULTS
+===================================================
+
+Command:
+python -m pytest -v --html=pytest-report.html --self-contained-html
+
+Result:
+42 passed, 1 warning in 1.19s
+
+Test distribution:
+- tests/test_api.py:        27 passed
+- tests/test_calculator.py: 12 passed
+- tests/test_discount.py:    3 passed
+
+Total:
+- Collected: 42
+- Passed:    42
+- Failed:     0
+- Skipped:    0
+- Warnings:   1
+
+Warning:
+StarletteDeprecationWarning: Using httpx with starlette.testclient is
+deprecated; install httpx2 instead.
+
+Note:
+The warning did not cause any test to fail. These results are copied
+from the test run shared by the project owner on 2026-12-26.
